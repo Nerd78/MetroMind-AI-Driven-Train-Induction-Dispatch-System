@@ -1,0 +1,41 @@
+{
+  "wear_tear": {
+    "train_mileage": 0.3079259991645813,
+    "route_distance": 0.0002751712454482913,
+    "route_complexity": 0.3225472867488861,
+    "time_of_day_encoded": 0.00018195025040768087,
+    "weather_impact": 0.17665618658065796,
+    "maintenance_interval": 0.19107769429683685,
+    "fitness_status_encoded": 0.00024096487322822213,
+    "job_card_status_encoded": 0.00022620291565544903,
+    "operational_readiness": 0.000302024680422619,
+    "last_breakdown_days": 0.0002989254717249423,
+    "average_speed": 0.0002676067815627903
+  },
+  "cost_efficiency": {
+    "train_mileage": 0.00013445623335428536,
+    "route_distance": 0.5618879199028015,
+    "route_complexity": 0.29090818762779236,
+    "time_of_day_encoded": 8.243801130447537e-05,
+    "weather_impact": 0.00012548854283522815,
+    "maintenance_interval": 0.00014877990179229528,
+    "fitness_status_encoded": 0.00010254786320729181,
+    "job_card_status_encoded": 0.00014286900113802403,
+    "operational_readiness": 0.00015079925651662052,
+    "last_breakdown_days": 0.00013783443137072027,
+    "average_speed": 0.146178737282753
+  },
+  "operational_risk": {
+    "train_mileage": 3.35821823682636e-05,
+    "route_distance": 1.845727820182219e-05,
+    "route_complexity": 4.6509627281920984e-05,
+    "time_of_day_encoded": 1.711461845843587e-05,
+    "weather_impact": 2.9872604500269517e-05,
+    "maintenance_interval": 2.7542986572370864e-05,
+    "fitness_status_encoded": 0.29715093970298767,
+    "job_card_status_encoded": 0.6291657090187073,
+    "operational_readiness": 0.0734393447637558,
+    "last_breakdown_days": 3.733571429620497e-05,
+    "average_speed": 3.359284164616838e-05
+  }
+}
